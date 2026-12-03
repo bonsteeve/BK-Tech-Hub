@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   applicationName: siteConfig.name,
   icons: {
     icon: [{ url: "/images/brand/logo-mark.svg", type: "image/svg+xml" }],
-    apple: "/images/favicon1.png",
+    apple: "/images/brand/logo-mark-180.png",
   },
   keywords: [
     "BK Tech Hub",
